@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 备份 / 补丁产物
+*.bak
+*.conc5.bak
+*.runner5.bak
+
+# 厂商二进制与安装包内容（不要提交）
+*.amd64
+@appcenter/
+@appdata/
+@appcon/
