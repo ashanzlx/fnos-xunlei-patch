@@ -127,8 +127,6 @@ sudo tail -n 200 /var/apps/xunlei/var/pan-xunlei-com.log \
   | grep -o 't_id=[A-Za-z0-9_-]*' | sort -u | wc -l
 ```
 
-对照实测：混合任务应到 10；纯云盘一般 6 左右（云端限制）；纯磁力到 10。
-
 ---
 
 ## 六、升级与回滚
