@@ -1,3 +1,6 @@
+<img width="449" height="552" alt="屏幕截图_28-11-2026_19117_192 168 2 145" src="https://github.com/user-attachments/assets/800b48dd-a059-4baf-a76a-5466c5e8f081" />
+
+
 # 迅雷（飞牛 fnOS）并发上限调整工具
 
 把迅雷 NAS 版「同时下载任务数」的硬上限 **5 → 10**（可自定义任意值）。
