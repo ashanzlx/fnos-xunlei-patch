@@ -45,7 +45,7 @@ sudo python3 /vol1/@apptemp/xunlei/xunlei-tool.py patch
 
 # 5) 打开迅雷 → 设置 → 同时下载任务数
 #    下拉框里现在有 1..10，直接选 10 → 确定
-#    如果还是 1..5：Ctrl+Shift+R 强刷，或换隐身窗口（浏览器缓存）
+#    如果还是只有 1..5：Ctrl+Shift+R 强刷，或清除浏览器cookie，或在隐私窗口打开测试。
 
 # 6) 确认状态
 sudo python3 /vol1/@apptemp/xunlei/xunlei-tool.py status
